@@ -1,0 +1,24 @@
+# Core
+python-dotenv
+requests
+
+# Embeddings & NLP
+sentence-transformers
+numpy
+
+# LLM Providers
+google-generativeai
+Pillow
+
+# RAG / vector store
+sqlite-utils
+
+# UI
+gradio
+
+# Telegram Bot
+python-telegram-bot
+
+# Document processing
+pypdf
+python-docx
